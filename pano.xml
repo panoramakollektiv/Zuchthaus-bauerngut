@@ -1,0 +1,900 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" appversion="7.1.9" hassounds="0" apprev="20995">
+  <panorama id="node1">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="223.1" fovmode="2">
+      <start pan="0.321504" projection="4" tilt="7.12663" fov="108.504"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node1" description="" author="" latitude="52.262394" tags="panos" altitude="69.50" copyright="" info="" heading="223.1" title="Eingang" datetime="06.09.25 16:16" comment="" longitude="9.069997" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-359.61" description="" skinid="ht_node" target="10.2/-1.2/100.0" id="Point01" distance="9.16608" title="Gaderobe" tilt="6.37" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="210.9" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node2" description="" author="" latitude="52.262475" tags="panos" altitude="66.70" copyright="" info="" heading="210.9" title="Gaderobe" datetime="06.09.25 16:17" comment="" longitude="9.069972" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-359.94" description="" skinid="ht_node" target="1.2/-11.7/100.0" id="Point01" distance="27.313" title="Durchgang Innenhof" tilt="-0.18" url="{node3}"/>
+      <hotspot pan="-173.18" description="" skinid="ht_node" target="-179.9/-5.6/108.5" id="Point02" distance="9.16608" title="Eingang" tilt="-8.96" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="224.2" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node3" description="" author="" latitude="52.262700" tags="panos" altitude="90.10" copyright="" info="" heading="224.2" title="Durchgang Innenhof" datetime="06.09.25 16:18" comment="" longitude="9.070133" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-0.06" description="" skinid="ht_node" target="0.0/0.0/100.0" id="Point01" distance="2.73837" title="Eingang Innenhof" tilt="-21.87" url="{node4}"/>
+      <hotspot pan="-181.07" description="" skinid="ht_node" target="-177.0/-3.1/100.0" id="Point02" distance="27.313" title="Gaderobe" tilt="-6.69" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="230.5" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node4" description="" author="" latitude="52.262711" tags="panos" altitude="104.10" copyright="" info="" heading="230.5" title="Eingang Innenhof" datetime="06.09.25 16:20" comment="" longitude="9.070097" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-272.66" description="" skinid="ht_node" target="86.1/-3.4/100.0" id="Point01" distance="6.84903" title="Buffet" tilt="-7.46" url="{node5}"/>
+      <hotspot pan="-297.12" description="" skinid="ht_node" target="78.2/-11.6/100.0" id="Point02" distance="2.32936" title="Buffet" tilt="-8.97" url="{node7}"/>
+      <hotspot pan="-183.74" description="" skinid="ht_node" target="179.5/-4.2/100.0" id="Point03" distance="2.73837" title="Durchgang Innenhof" tilt="-1.91" url="{node3}"/>
+      <hotspot pan="-107" description="" skinid="ht_node" target="" id="Point04" distance="15.5891" title="zu den Toiletten" tilt="-4.93" url="{node15}"/>
+      <hotspot pan="-23.96" description="" skinid="ht_node" target="" id="Point05" distance="9.60159" title="Mitte Innenhof" tilt="-9.29" url="{node16}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="226.8" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node5" description="" author="" latitude="52.262733" tags="panos" altitude="113.40" copyright="" info="" heading="226.8" title="Buffet" datetime="06.09.25 16:21" comment="" longitude="9.070003" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-349.17" description="" skinid="ht_node" target="4.5/-0.5/100.0" id="Point01" distance="3.55733" title="Buffet" tilt="-9.9" url="{node6}"/>
+      <hotspot pan="-32.78" description="" skinid="ht_node" target="-36.8/-1.0/100.0" id="Point02" distance="8.88811" title="Buffet" tilt="-11.8" url="{node7}"/>
+      <hotspot pan="-96.31" description="" skinid="ht_node" target="-94.3/-6.1/100.0" id="Point03" distance="6.84903" title="Eingang Innenhof" tilt="-11.3" url="{node4}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="218.7" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node6" description="" author="" latitude="52.262719" tags="panos" altitude="109.60" copyright="" info="" heading="218.7" title="Buffet" datetime="06.09.25 16:21" comment="" longitude="9.070050" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-24.93" description="" skinid="ht_node" target="-30.9/-0.7/100.0" id="Point01" distance="8.86687" title="Durchgang Tische" tilt="-7.4" url="{node8}"/>
+      <hotspot pan="-158.82" description="" skinid="ht_node" target="173.1/-11.9/100.0" id="Point02" distance="3.55733" title="Buffet" tilt="-11.62" url="{node5}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="223" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node7" description="" author="" latitude="52.262694" tags="panos" altitude="109.10" copyright="" info="" heading="223" title="Buffet" datetime="06.09.25 16:22" comment="" longitude="9.070117" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-201.83" description="" skinid="ht_node" target="172.9/-19.1/100.0" id="Point01" distance="8.88811" title="Buffet" tilt="-12.48" url="{node5}"/>
+      <hotspot pan="-127.02" description="" skinid="ht_node" target="173.5/0.3/100.0" id="Point02" distance="2.32936" title="Eingang Innenhof" tilt="-12.14" url="{node4}"/>
+      <hotspot pan="-1.29" description="" skinid="ht_node" target="-3.3/-5.2/100.0" id="Point03" distance="5.27951" title="Durchgang Tische" tilt="-4.87" url="{node8}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="226.8" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node8" description="" author="" latitude="52.262647" tags="panos" altitude="106.40" copyright="" info="" heading="226.8" title="Durchgang Tische" datetime="06.09.25 16:23" comment="" longitude="9.070106" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-181.07" description="" skinid="ht_node" target="-179.2/-10.0/100.0" id="Point01" distance="5.27951" title="Buffet" tilt="-8.55" url="{node7}"/>
+      <hotspot pan="-195.09" description="" skinid="ht_node" target="88.6/-22.2/100.0" id="Point02" distance="5.27951" title="Buffet" tilt="-12.14" url="{node7}"/>
+      <hotspot pan="-227.59" description="" skinid="ht_node" target="94.5/-21.0/100.0" id="Point04" distance="8.86687" title="Buffet" tilt="-9.43" url="{node6}"/>
+      <hotspot pan="-31.27" description="" skinid="ht_node" target="0.0/0.0/100.0" id="Point03" distance="9.98951" title="Stehtisch/Bühne" tilt="-5.35" url="{node10}"/>
+      <hotspot pan="-356.01" description="" skinid="ht_node" target="18.6/2.1/100.0" id="Point05" distance="9.56091" title="Cocktailbar" tilt="-0.02" url="{node33}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="222.9" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node10" description="" author="" latitude="52.262736" tags="panos" altitude="87.40" copyright="" info="" heading="222.9" title="Stehtisch/Bühne" datetime="06.09.25 16:27" comment="" longitude="9.070086" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-213.52" description="" skinid="ht_node" target="134.2/-12.8/100.0" id="Point01" distance="9.98951" title="Durchgang Tische" tilt="-4.79" url="{node8}"/>
+      <hotspot pan="-187.14" description="" skinid="ht_node" target="177.4/-1.8/100.0" id="Point02" distance="11.5252" title="Mitte Innenhof" tilt="-5.74" url="{node16}"/>
+      <hotspot pan="-92.31" description="" skinid="ht_node" target="11.8/-2.4/100.0" id="Point03" distance="3.94724" title="Stehtisch Treppe" tilt="-7.71" url="{node11}"/>
+      <hotspot pan="-52.85" description="" skinid="ht_node" target="-158.9/-10.7/100.0" id="Point04" distance="1.2696" title="Fotoecke" tilt="-3.84" url="{node12}"/>
+      <hotspot pan="-130.43" description="" skinid="ht_node" target="46.0/-3.6/100.0" id="Point05" distance="10.1636" title="Theke" tilt="-5.53" url="{node13}"/>
+      <hotspot pan="-269.66" description="" skinid="ht_node" target="100.5/-0.3/100.0" id="Point06" distance="3.44792" title="Cocktailbar" tilt="-2.29" url="{node33}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="184.5" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node11" description="" author="" latitude="52.262736" tags="panos" altitude="95.80" copyright="" info="" heading="184.5" title="Stehtisch Treppe" datetime="06.09.25 16:29" comment="" longitude="9.070144" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-292.53" description="" skinid="ht_node" target="-158.4/-3.9/100.0" id="Point01" distance="4.45858" title="Fotoecke" tilt="-5.24" url="{node12}"/>
+      <hotspot pan="-67.84" description="" skinid="ht_node" target="24.0/-0.4/100.0" id="Point02" distance="12.9734" title="Theke" tilt="-6.45" url="{node13}"/>
+      <hotspot pan="-156.87" description="" skinid="ht_node" target="106.5/-0.8/100.0" id="Point03" distance="3.94724" title="Stehtisch/Bühne" tilt="-11.02" url="{node10}"/>
+      <hotspot pan="-109.25" description="" skinid="ht_node" target="145.3/-5.0/100.0" id="Point04" distance="13.7956" title="Mitte Innenhof" tilt="-4.26" url="{node16}"/>
+      <hotspot pan="-348.94" description="" skinid="ht_node" target="61.0/-4.0/100.0" id="Point05" distance="19.3524" title="Treppe" tilt="1.75" url="{node24}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node12">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="185.7" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node12" description="" author="" latitude="52.262747" tags="panos" altitude="104.50" copyright="" info="" heading="185.7" title="Fotoecke" datetime="06.09.25 16:30" comment="" longitude="9.070081" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-46.75" description="" skinid="ht_node" target="53.2/-4.4/100.0" id="Point01" distance="15.2926" title="Treppe" tilt="3.89" url="{node24}"/>
+      <hotspot pan="-106.46" description="" skinid="ht_node" target="145.4/-5.0/100.0" id="Point02" distance="1.2696" title="Stehtisch/Bühne" tilt="-4.48" url="{node10}"/>
+      <hotspot pan="-71.66" description="" skinid="ht_node" target="12.0/-4.6/100.0" id="Point03" distance="10.9651" title="Theke" tilt="-3.82" url="{node13}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node13">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="209.6" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node13" description="" author="" latitude="52.262664" tags="panos" altitude="119.90" copyright="" info="" heading="209.6" title="Theke" datetime="06.09.25 16:31" comment="" longitude="9.069994" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-337.85" description="" skinid="ht_node" target="12.7/0.1/100.0" id="Point01" distance="11.884" title="Theke" tilt="-2.96" url="{node14}"/>
+      <hotspot pan="-100.12" description="" skinid="ht_node" target="59.4/-5.5/100.0" id="Point02" distance="10.1636" title="Stehtisch/Bühne" tilt="-5.64" url="{node10}"/>
+      <hotspot pan="-176.54" description="" skinid="ht_node" target="-154.5/-9.5/100.0" id="Point03" distance="10.9651" title="Fotoecke" tilt="-4.34" url="{node12}"/>
+      <hotspot pan="-194.29" description="" skinid="ht_node" target="62.2/-4.6/100.0" id="Point04" distance="10.9239" title="Treppe" tilt="1.34" url="{node24}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node14">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="204.7" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node14" description="" author="" latitude="52.262569" tags="panos" altitude="129.50" copyright="" info="" heading="204.7" title="Theke" datetime="06.09.25 16:32" comment="" longitude="9.069914" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-340.86" description="" skinid="ht_node" target="20.2/-10.4/100.0" id="Point01" distance="10.4452" title="zu den Toiletten" tilt="-5.15" url="{node15}"/>
+      <hotspot pan="-178.62" description="" skinid="ht_node" target="178.0/-3.6/100.0" id="Point02" distance="11.884" title="Theke" tilt="-4.97" url="{node13}"/>
+      <hotspot pan="-161.84" description="" skinid="ht_node" target="117.1/-7.3/100.0" id="Point03" distance="24.2866" title="Stehtisch Treppe" tilt="-4.51" url="{node11}"/>
+      <hotspot pan="-139.22" description="" skinid="ht_node" target="39.0/-2.0/100.0" id="Point04" distance="21.9511" title="Stehtisch/Bühne" tilt="-4.29" url="{node10}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node15">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="195.5" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node15" description="" author="" latitude="52.262661" tags="panos" altitude="96.20" copyright="" info="" heading="195.5" title="zu den Toiletten" datetime="06.09.25 16:33" comment="" longitude="9.069883" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-117" description="" skinid="ht_node" target="88.1/-6.1/100.0" id="Point01" distance="15.5891" title="Eingang Innenhof" tilt="-5.5" url="{node4}"/>
+      <hotspot pan="-201.64" description="" skinid="ht_node" target="-165.9/-0.4/100.0" id="Point02" distance="10.4452" title="Theke" tilt="-2.74" url="{node14}"/>
+      <hotspot pan="-319.17" description="" skinid="ht_node" target="-63.9/-6.8/100.0" id="Point03" distance="24.5843" title="Damentoilette" tilt="-10.31" url="{node23}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node16">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="225.6" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node16" description="" author="" latitude="52.262644" tags="panos" altitude="107.30" copyright="" info="" heading="225.6" title="Mitte Innenhof" datetime="06.09.25 16:34" comment="" longitude="9.070008" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-130.86" description="" skinid="ht_node" target="" id="Point01" distance="8.71449" title="zu den Toiletten" tilt="-2.62" url="{node15}"/>
+      <hotspot pan="-180.1" description="" skinid="ht_node" target="175.1/3.4/100.0" id="Point02" distance="9.60159" title="Eingang Innenhof" tilt="-4" url="{node4}"/>
+      <hotspot pan="-225.74" description="" skinid="ht_node" target="117.4/-12.0/100.0" id="Point03" distance="9.9022" title="Buffet" tilt="-5.41" url="{node5}"/>
+      <hotspot pan="-3.63" description="" skinid="ht_node" target="0.0/0.0/100.0" id="Point04" distance="11.5252" title="Stehtisch/Bühne" tilt="-2.85" url="{node10}"/>
+      <hotspot pan="-42.75" description="" skinid="ht_node" target="166.7/-1.5/100.0" id="Point05" distance="2.41941" title="Theke" tilt="-1.86" url="{node13}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node23">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="232.6" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node23" description="" author="" latitude="52.262669" tags="panos" altitude="69.50" copyright="" info="" heading="232.6" title="Damentoilette" datetime="06.09.25 16:42" comment="" longitude="9.070244" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-264.72" description="" skinid="ht_node" target="-163.0/-6.1/100.0" id="Point01" distance="24.5843" title="zu den Toiletten" tilt="-4.19" url="{node15}"/>
+      <hotspot pan="-65.35" description="" skinid="ht_node" target="-109.6/-2.2/100.0" id="Point02" distance="23.9721" title="Flur " tilt="-4.26" url="{node19}"/>
+      <hotspot pan="-13.59" description="" skinid="ht_node" target="5.4/-4.6/100.0" id="Point03" distance="32.1274" title="Damentoilette Waschbecken" tilt="-9.14" url="{node32}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node20">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="229.1" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node20" description="" author="" latitude="52.262583" tags="panos" altitude="76.55" copyright="" info="" heading="229.1" title="Herrentoilette" datetime="06.09.25 16:39" comment="" longitude="9.070572" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-299.12" description="" skinid="ht_node" target="28.0/-11.7/100.0" id="Point01" distance="0.340281" title="Flur " tilt="-6.55" url="{node19}"/>
+      <hotspot pan="-14.8" description="" skinid="ht_node" target="-20.9/-4.0/100.0" id="Point02" distance="30.0118" title="Herrentoilette Waschbecken" tilt="-5" url="{node21}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node17">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="234.3" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node17" description="" author="" latitude="52.262686" tags="panos" altitude="97.93" copyright="" info="" heading="234.3" title="Damentoilette Kabinen" datetime="06.09.25 16:37" comment="" longitude="9.069864" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-286.64" description="" skinid="ht_node" target="50.0/-7.1/100.0" id="Point01" distance="11.632" title="Damentoilette Waschbecken" tilt="-7.67" url="{node32}"/>
+      <hotspot pan="-72.54" description="" skinid="ht_node" target="172.7/-9.7/100.0" id="Point02" distance="49.1952" title="Damantoilette Kabinen" tilt="-9.03" url="{node18}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node18">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="224.5" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node18" description="" author="" latitude="52.262583" tags="panos" altitude="76.55" copyright="" info="" heading="224.5" title="Damantoilette Kabinen" datetime="06.09.25 16:38" comment="" longitude="9.070567" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-285.53" description="" skinid="ht_node" target="77.1/-9.6/100.0" id="Point01" distance="49.1952" title="Damentoilette Kabinen" tilt="-7.29" url="{node17}"/>
+      <hotspot pan="-183.02" description="" skinid="ht_node" target="-122.0/-20.7/100.0" tilt="-7.27" id="Point02" title="Flur " url="{node19}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node19">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="226.5" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node19" description="" author="" latitude="52.262583" tags="panos" altitude="76.55" copyright="" info="" heading="226.5" title="Flur " datetime="06.09.25 16:39" comment="" longitude="9.070567" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-100.86" description="" skinid="ht_node" target="-66.5/-8.3/100.0" id="Point01" distance="0.340281" title="Herrentoilette" tilt="-4.74" url="{node20}"/>
+      <hotspot pan="-25.45" description="" skinid="ht_node" target="-24.3/-12.1/100.0" tilt="-8.68" id="Point02" title="Damantoilette Kabinen" url="{node18}"/>
+      <hotspot pan="-296.9" description="" skinid="ht_node" target="57.8/-6.1/100.0" id="Point03" distance="23.9721" title="Damentoilette" tilt="-5.28" url="{node23}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node21">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="204.3" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node21" description="" author="" latitude="52.262811" tags="panos" altitude="104.90" copyright="" info="" heading="204.3" title="Herrentoilette Waschbecken" datetime="06.09.25 16:40" comment="" longitude="9.070336" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-134.26" description="" skinid="ht_node" target="-29.0/-26.8/100.0" id="Point01" distance="24.9923" title="Pissoir" tilt="-11.04" url="{node22}"/>
+      <hotspot pan="-259.85" description="" skinid="ht_node" target="45.6/-9.8/100.0" id="Point02" distance="30.0118" title="Herrentoilette" tilt="-9.49" url="{node20}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node22">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="229.4" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node22" description="" author="" latitude="52.262803" tags="panos" altitude="83.50" copyright="" info="" heading="229.4" title="Pissoir" datetime="06.09.25 16:41" comment="" longitude="9.069969" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-282.17" description="" skinid="ht_node" target="-11.7/-5.9/100.0" id="Point01" distance="24.9923" title="Herrentoilette Waschbecken" tilt="-5.72" url="{node21}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node24">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="200.8" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node24" description="" author="" latitude="52.262719" tags="panos" altitude="101.40" copyright="" info="" heading="200.8" title="Treppe" datetime="06.09.25 16:45" comment="" longitude="9.069861" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-299.56" description="" skinid="ht_node" target="62.3/-10.2/100.0" id="Point01" distance="16.8333" title="Essbereich Innen" tilt="-5.3" url="{node25}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node25">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="197.8" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node25" description="" author="" latitude="52.262711" tags="panos" altitude="77.50" copyright="" info="" heading="197.8" title="Essbereich Innen" datetime="06.09.25 16:48" comment="" longitude="9.070108" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-128.31" description="" skinid="ht_node" target="-112.7/-3.3/100.0" id="Point01" distance="16.8333" title="Treppe" tilt="-4.97" url="{node24}"/>
+      <hotspot pan="-210.25" description="" skinid="ht_node" target="115.7/-3.0/100.0" id="Point02" distance="14.7719" title="Essbereich Innen" tilt="-5" url="{node26}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node26">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="188.5" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node26" description="" author="" latitude="52.262714" tags="panos" altitude="79.60" copyright="" info="" heading="188.5" title="Essbereich Innen" datetime="06.09.25 16:49" comment="" longitude="9.070325" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-66.62" description="" skinid="ht_node" target="-30.3/-2.4/100.0" id="Point01" distance="14.7719" title="Essbereich Innen" tilt="-3.6" url="{node25}"/>
+      <hotspot pan="-157.17" description="" skinid="ht_node" target="-15.6/-6.4/100.0" id="Point03" distance="13.234" title="Essbereich Innen" tilt="-4.93" url="{node27}"/>
+      <hotspot pan="-244.73" description="" skinid="ht_node" target="25.9/-4.3/100.0" id="Point02" distance="15.1767" title="Essbereich Innen" tilt="-3.35" url="{node28}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node27">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="228" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node27" description="" author="" latitude="52.262742" tags="panos" altitude="81.30" copyright="" info="" heading="228" title="Essbereich Innen" datetime="06.09.25 16:49" comment="" longitude="9.070514" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-190.94" description="" skinid="ht_node" target="26.5/-2.0/100.0" id="Point01" distance="13.234" title="Essbereich Innen" tilt="-5.98" url="{node26}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node28">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="217.6" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node28" description="" author="" latitude="52.262792" tags="panos" altitude="81.10" copyright="" info="" heading="217.6" title="Essbereich Innen" datetime="06.09.25 16:50" comment="" longitude="9.070508" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-187.71" description="" skinid="ht_node" target="" id="Point01" distance="5.57472" title="Essbereich Innen" tilt="-7.96" url="{node27}"/>
+      <hotspot pan="-160.38" description="" skinid="ht_node" target="-30.6/-2.5/100.0" id="Point02" distance="28.6737" title="Essbereich Innen" tilt="-3.14" url="{node25}"/>
+      <hotspot pan="-268.95" description="" skinid="ht_node" target="0.7/-23.0/100.0" id="Point03" distance="1.78432" title="Essbereich Innen" tilt="-9.41" url="{node29}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node29">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="206.4" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node29" description="" author="" latitude="52.262808" tags="panos" altitude="81.00" copyright="" info="" heading="206.4" title="Essbereich Innen" datetime="06.09.25 16:50" comment="" longitude="9.070506" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-7.59" description="" skinid="ht_node" target="-112.4/-3.3/100.0" id="Point01" distance="44.9978" title="Treppe" tilt="-1.51" url="{node24}"/>
+      <hotspot pan="-302.85" description="" skinid="ht_node" target="-142.0/-9.4/100.0" id="Point02" distance="1.78432" title="Essbereich Innen" tilt="-5.13" url="{node28}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node30">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node30/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="227.9" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node30" description="" author="" latitude="52.262819" tags="panos" altitude="80.70" copyright="" info="" heading="227.9" title="Durchgang Innen" datetime="06.09.25 16:50" comment="" longitude="9.070469" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-302.97" description="" skinid="ht_node" target="0.0/0.0/100.0" id="Point01" distance="2.79942" title="Essbereich Innen" tilt="-7.05" url="{node29}"/>
+      <hotspot pan="-270.79" description="" skinid="ht_node" target="-30.8/-2.8/100.0" id="Point02" distance="27.3462" title="Essbereich Innen" tilt="-3.12" url="{node25}"/>
+      <hotspot pan="-82.77" description="" skinid="ht_node" target="-98.8/-9.8/100.0" id="Point03" distance="16.4346" title="Buffet Innen" tilt="-6.32" url="{node31}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node31">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="224.8" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node31" description="" author="" latitude="52.262911" tags="panos" altitude="82.00" copyright="" info="" heading="224.8" title="Buffet Innen" datetime="06.09.25 16:51" comment="" longitude="9.070658" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-270.39" description="" skinid="ht_node" target="89.0/-1.1/100.0" id="Point01" distance="16.4346" title="Durchgang Innen" tilt="-8.1" url="{node30}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node32">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="227.3" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node32" description="" author="" latitude="52.262592" tags="panos" altitude="108.20" copyright="" info="" heading="227.3" title="Damentoilette Waschbecken" datetime="06.09.25 16:36" comment="" longitude="9.069789" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-83.94" description="" skinid="ht_node" target="-51.8/-5.8/100.0" id="Point01" distance="11.632" title="Damentoilette Kabinen" tilt="-8.41" url="{node17}"/>
+      <hotspot pan="-153.7" description="" skinid="ht_node" target="-47.0/-4.2/100.0" id="Point02" distance="32.1274" title="Damentoilette" tilt="-9.16" url="{node23}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <panorama id="node33">
+    <input levelbiashidpi="1.000" levelingpitch="0" width="2752" levelbias="0.400" height="2752" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level height="2752" predecode="0" preload="0" width="2752"/>
+      <level height="1376" predecode="0" preload="0" width="1376"/>
+      <level height="688" predecode="0" preload="0" width="688"/>
+      <level height="344" predecode="1" preload="1" width="344"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="218.4" fovmode="2">
+      <start pan="0" projection="4" tilt="0" fov="100"/>
+      <flyin pan="0" projection="9" tilt="-90" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-80"/>
+      <max scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330" fov="140"/>
+    </view>
+    <userdata nodeid="node33" description="" author="" latitude="52.262731" tags="panos" altitude="94.00" copyright="" info="" heading="218.4" title="Cocktailbar" datetime="06.09.25 16:26" comment="" longitude="9.070136" customnodeid="" source=""/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label wordwrap="1" borderradius="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundalpha="1" enabled="1" border="1" textcolor="0x000000" background="1" backgroundcolor="0xffffff" textalpha="1"/>
+      <polystyle handcursor="1" backgroundalpha="0.25098" mode="0" bordercolor="0x0000ff" backgroundcolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-169.76" description="" skinid="ht_node" target="179.1/-7.2/100.0" id="Point01" distance="9.56091" title="Durchgang Tische" tilt="-4.16" url="{node8}"/>
+      <hotspot pan="-43.73" description="" skinid="ht_node" target="0.0/0.0/100.0" id="Point02" distance="3.44792" title="Stehtisch/Bühne" tilt="-4.16" url="{node10}"/>
+      <hotspot pan="-60.3" description="" skinid="ht_node" target="-155.2/-0.9/100.0" id="Point03" distance="4.14438" title="Fotoecke" tilt="-1.28" url="{node12}"/>
+      <hotspot pan="-104.22" description="" skinid="ht_node" target="59.0/-8.3/100.0" id="Point04" distance="12.2023" title="Theke" tilt="-2.4" url="{node13}"/>
+      <hotspot pan="-80.57" description="" skinid="ht_node" target="62.6/1.1/100.0" id="Point05" distance="18.7629" title="Treppe" tilt="1.77" url="{node24}"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomspeed="2" enabled="1" blendtime="1" blendcolor="0x000000" type="crossdissolve" softedge="0"/>
+    <animation animsequence="Animation01" useinautorotation="0" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" zoomcentercursor="1" simulatemass="1" contextvr="1" hideabout="0" sensitivity="8" lockedmouse="0" lockedkeyboardzoom="0" lockedwheel="0" invertwheel="0" speedwheel="1" rubberband="0" invertcontrol="1" lockedkeyboard="0" contextfullscreen="1" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="1"/>
+  </panorama>
+  <masternode>
+    <userdata description="" author="" tags="" copyright="" title="" comment=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
